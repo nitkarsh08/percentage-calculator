@@ -1,0 +1,78 @@
+.App {
+  text-align: center;
+  font-family: Arial, sans-serif;
+  margin-top: 50px;
+  border: 2px solid #02081a;
+  border-radius: 5%;
+  border-style: double;
+  width: fit-content;
+  padding-bottom: 4%;
+  padding-top: 3%;
+
+}
+h1{
+  color: #9a0d75;
+  text-shadow: #0056b3 ;
+
+}
+
+input {
+  display: block;
+  margin: 10px auto;
+  padding: 8px;
+  width: 250px;
+  font-size: 16px;
+}
+
+.buttons {
+  margin-top: 15px;
+  margin: 5px;
+}
+
+button {
+  margin: 15px;
+  padding: 10px 20px;
+  font-size: 18px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+.clear-btn {
+  background: #dc3545;
+}
+.calculate-btn, .clear-btn {animation: slideIn 2s infinite;}
+   @keyframes slideIn{
+    0% , 100% {transform:scale(1);}
+    50% {transform: scale(1.2);}
+}
+
+.clear-btn:hover {
+  background: #a71d2a;
+}
+
+.recalc-btn {
+  margin-top: 10px;
+  background: #28a745;
+}
+
+.recalc-btn:hover {
+  background: #1e7e34;
+}
+
+.output {
+  margin-top: 20px;
+  font-size: 18px;
+}
+
+.nku{
+   text-align:center ;
+  font-family: Arial, sans-serif;
+  margin-top: 50px;
+}
